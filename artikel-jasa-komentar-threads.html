@@ -389,11 +389,14 @@
   </footer>
 
  -->
-  <a href="https://wa.me/6282298402121?text=Halo%20Admin%20ColonyBuzz,%20saya%20ingin%20konsultasi%20campaign" target="_blank" rel="noopener" aria-label="Chat WhatsApp" class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center text-2xl shadow-2xl hover:scale-110 transition-transform">
-    <i class="fa-brands fa-whatsapp"></i>
+  <a href="https://wa.me/6282298402121?text=Halo%20Admin%20ColonyBuzz,%20saya%20ingin%20konsultasi%20campaign" target="_blank" rel="noopener" aria-label="Chat WhatsApp Admin ColonyBuzz" class="fixed right-5 z-[60] w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center text-2xl shadow-2xl hover:scale-110 active:scale-95 transition-transform" style="bottom:calc(1.25rem + env(safe-area-inset-bottom, 0px));">
+    <span class="absolute inset-0 rounded-full bg-[#25D366] animate-ping opacity-60" aria-hidden="true"></span>
+    <i class="fa-brands fa-whatsapp relative"></i>
   </a>
 
   <script>
+    // #ratecard tidak ada di homepage — alihkan ke halaman rate card (jangan sampai anchor mati)
+    if (location.hash === '#ratecard' && !document.getElementById('ratecard')) location.replace('rate-card.html');
     // Mobile menu
     function toggleMobileMenu() { document.getElementById('mobileMenu').classList.toggle('hidden'); }
 
